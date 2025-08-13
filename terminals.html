@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Terminals - YOTA Shipping Inc</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/terminals.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&family=Merriweather:ital@1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+</head>
+<body>
+  
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+               <img src="./assets/yota-images/Yota Shipping Logo files/Yota Shipping 1.png" alt="YOTA Shipping Logo">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="sustainability.html" class="nav-link">Sustainability</a></li>
+                <li><a href="responsibility.html" class="nav-link">Responsibility</a></li>
+                <li><a href="terminals.html" class="nav-link active">Terminals</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+ <!-- Terminal Hero Section -->
+<section class="terminal-hero">
+    <div class="hero-container">
+        <h1>Our Global Terminal Network</h1>
+        <p>State-of-the-art facilities across 6 continents delivering world-class port operations and logistics solutions</p>
+    </div>
+</section>
+
+<!-- Terminal Intro -->
+<section class="terminal-intro">
+    <div class="container">
+        <div class="intro-content" data-aos="fade-up">
+            <h2>World-Class Terminal Facilities</h2>
+            <p>YOTA Shipping operates a global network of advanced terminals designed for efficiency, security, and environmental sustainability. Our facilities are equipped with cutting-edge technology to handle your cargo with precision and care.</p>
+            <div class="mission-statement" data-aos="fade-up" data-aos-delay="200">
+                <blockquote>
+                    "Connecting global trade through innovative terminal operations that set the standard for performance and reliability."
+                </blockquote>
+                <p>- YOTA Terminal Operations Pledge</p>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Terminal Features -->
+    <section class="terminal-features section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">WORLD-CLASS TERMINAL FACILITIES</h2>
+                <p class="section-subtitle">Designed for efficiency, security, and sustainability</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>Automated Operations</h3>
+                    <p>AI-powered cranes and automated guided vehicles ensure precision handling and 24/7 operations with minimal human intervention.</p>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">
+                        <i class="fas fa-solar-panel"></i>
+                    </div>
+                    <h3>Green Terminals</h3>
+                    <p>Solar-powered facilities with shore power connections reduce carbon footprint by up to 40% compared to conventional terminals.</p>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Advanced Security</h3>
+                    <p>Biometric access, AI surveillance, and radiation scanning provide comprehensive cargo and facility protection.</p>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>High Productivity</h3>
+                    <p>Average crane productivity of 40 moves per hour with berth productivity exceeding 150 moves per hour.</p>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Intermodal Connectivity</h3>
+                    <p>Direct rail and road connections with dedicated freight corridors for seamless hinterland distribution.</p>
+                </div>
+                
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="feature-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Smart Tracking</h3>
+                    <p>Real-time container tracking with IoT sensors providing temperature, humidity, and shock monitoring.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Terminals Map -->
+    <section class="global-terminals section-padding bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">OUR TERMINAL LOCATIONS</h2>
+                <p class="section-subtitle">Strategic hubs connecting global trade routes</p>
+            </div>
+            
+            <div class="terminals-map" id="terminalsMap" data-aos="fade-up">
+                <!-- Map will be rendered here by Leaflet.js -->
+            </div>
+            
+            <div class="terminals-list">
+                <div class="terminal-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="terminal-image">
+                        <img src="./assets/yota-images/img006.jpg" alt="Rotterdam Terminal">
+                    </div>
+                    <div class="terminal-content">
+                        <h3>Rotterdam, Netherlands</h3>
+                        <div class="terminal-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>180 hectares</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ship"></i>
+                                <span>18m draft</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-boxes"></i>
+                                <span>5M TEU capacity</span>
+                            </div>
+                        </div>
+                        <p>Our European flagship terminal featuring fully automated stacking cranes and direct rail connections to 15 European countries. The terminal operates 24/7 with an average truck turnaround time of 25 minutes.</p>
+                        <a href="#" class="read-more">View Terminal Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="terminal-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="terminal-image">
+                        <img src="./assets/yota-images/img005.jpg" alt="Singapore Terminal">
+                    </div>
+                    <div class="terminal-content">
+                        <h3>Singapore</h3>
+                        <div class="terminal-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>150 hectares</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ship"></i>
+                                <span>16m draft</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-boxes"></i>
+                                <span>4.2M TEU capacity</span>
+                            </div>
+                        </div>
+                        <p>Asia-Pacific hub with the region's first fully electrified rubber-tired gantry cranes. Features a 1.2km quay wall capable of handling 3 ultra-large container vessels simultaneously. Integrated with the Port of Singapore's digitalPORT system.</p>
+                        <a href="#" class="read-more">View Terminal Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="terminal-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="terminal-image">
+                        <img src="./assets/yota-images/img0015.jpg" alt="Los Angeles Terminal">
+                    </div>
+                    <div class="terminal-content">
+                        <h3>Los Angeles, USA</h3>
+                        <div class="terminal-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>120 hectares</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ship"></i>
+                                <span>15m draft</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-boxes"></i>
+                                <span>3.8M TEU capacity</span>
+                            </div>
+                        </div>
+                        <p>West Coast gateway featuring on-dock rail with direct connections to major US intermodal hubs. Our Clean Air Program has reduced emissions by 85% since 2010 through electrification and alternative fuel vehicles.</p>
+                        <a href="#" class="read-more">View Terminal Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="terminal-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="terminal-image">
+                        <img src="./assets/yota-images/img002.jpg" alt="Durban Terminal">
+                    </div>
+                    <div class="terminal-content">
+                        <h3>Durban, South Africa</h3>
+                        <div class="terminal-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>90 hectares</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-ship"></i>
+                                <span>14m draft</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-boxes"></i>
+                                <span>2.5M TEU capacity</span>
+                            </div>
+                        </div>
+                        <p>Africa's most advanced container terminal with dedicated cold storage facilities and direct rail links to Johannesburg. Our expansion project will add 800m of quay by 2026 to handle next-generation vessels.</p>
+                        <a href="#" class="read-more">View Terminal Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terminal Statistics -->
+    <section class="terminal-stats section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">BY THE NUMBERS</h2>
+                <p class="section-subtitle">Our terminal operations at a glance</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-number" data-target="28">0</div>
+                    <div class="stat-label">Global Terminals</div>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">% On-Time Performance</div>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-number" data-target="45">0</div>
+                    <div class="stat-label">Million TEUs Handled Annually</div>
+                </div>
+                <div class="stat-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-number" data-target="15000">0</div>
+                    <div class="stat-label">Employees Worldwide</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terminal Technology -->
+    <section class="terminal-tech section-padding bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">INNOVATIVE TERMINAL TECHNOLOGY</h2>
+                <p class="section-subtitle">Driving efficiency through digital transformation</p>
+            </div>
+            
+            <div class="tech-content">
+                <div class="tech-image" data-aos="fade-right">
+                    <img src="./assets/yota-images/Home/IMG21.jpg" alt="Terminal Technology">
+                </div>
+                <div class="tech-features" data-aos="fade-left">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>AI-Powered Optimization</h3>
+                            <p>Our proprietary NeuralPort system uses machine learning to optimize yard planning, vessel stowage, and equipment deployment in real-time.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-satellite-dish"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>5G Connected Equipment</h3>
+                            <p>Ultra-low latency 5G networks enable real-time control of automated cranes and vehicles with sub-10ms response times.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>Computer Vision</h3>
+                            <p>Advanced camera systems with object recognition automatically verify container numbers, detect damage, and monitor safety compliance.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-wind"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h3>Emission Monitoring</h3>
+                            <p>IoT sensors track energy consumption and emissions across all equipment, enabling data-driven sustainability improvements.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terminal CTA -->
+    <section class="terminal-cta">
+        <div class="container" data-aos="fade-up">
+            <h2>Need Terminal Services?</h2>
+            <p>Our port specialists are ready to optimize your supply chain with customized terminal solutions.</p>
+            <div class="cta-buttons">
+                <a href="contact.html" class="cta-button">
+                    Request Terminal Access <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="tel:+15551234567" class="cta-button secondary">
+                    <i class="fas fa-phone"></i> Call Terminal Operations
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="./assets/yota-images/Yota Shipping Logo files/Yota Shipping 1.png" alt="YOTA Shipping Logo" style="height: 50px;">
+                    </div>
+                    <p>Leading global shipping solutions with commitment to excellence and sustainability.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="sustainability.html">Sustainability</a></li>
+                        <li><a href="responsibility.html">Corporate Responsibility</a></li>
+                        <li><a href="terminals.html">Terminals</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Terminal Services</h3>
+                    <ul>
+                        <li><a href="#">Container Handling</a></li>
+                        <li><a href="#">Cold Storage</a></li>
+                        <li><a href="#">Dangerous Goods</a></li>
+                        <li><a href="#">Project Cargo</a></li>
+                        <li><a href="#">Customs Clearance</a></li>
+                        <li><a href="#">Truck Gate Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>terminals@yotashipping.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Harbor Blvd, New York, NY 10001</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <span>24/7 Terminal Support</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 YOTA SHIPPING INC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/terminals.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            easing: 'ease-in-out',
+            once: true
+        });
+        // Terminal Page Specific JavaScript
+
+document.addEventListener('DOMContentLoaded', function() {
+    // Initialize the map
+    initTerminalsMap();
+    
+    // Counter animation for statistics
+    animateStats();
+    
+    // Other terminal page specific functionality
+});
+
+function initTerminalsMap() {
+    // Initialize Leaflet map
+    const map = L.map('terminalsMap').setView([20, 0], 2);
+    
+    // Add tile layer (OpenStreetMap)
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(map);
+    
+    // Define terminal locations with custom icons
+    const terminals = [
+        {
+            name: "Rotterdam Terminal",
+            lat: 51.885,
+            lng: 4.285,
+            capacity: "5M TEU",
+            image: "./assets/yota-images/Terminals/rotterdam-thumb.jpg"
+        },
+        {
+            name: "Singapore Terminal",
+            lat: 1.265,
+            lng: 103.825,
+            capacity: "4.2M TEU",
+            image: "./assets/yota-images/Terminals/singapore-thumb.jpg"
+        },
+        {
+            name: "Los Angeles Terminal",
+            lat: 33.725,
+            lng: -118.275,
+            capacity: "3.8M TEU",
+            image: "./assets/yota-images/Terminals/los-angeles-thumb.jpg"
+        },
+        {
+            name: "Durban Terminal",
+            lat: -29.875,
+            lng: 31.025,
+            capacity: "2.5M TEU",
+            image: "./assets/yota-images/Terminals/durban-thumb.jpg"
+        },
+        {
+            name: "Shanghai Terminal",
+            lat: 31.385,
+            lng: 121.495,
+            capacity: "4.5M TEU",
+            image: "./assets/yota-images/Terminals/shanghai-thumb.jpg"
+        },
+        {
+            name: "Hamburg Terminal",
+            lat: 53.535,
+            lng: 9.985,
+            capacity: "3.2M TEU",
+            image: "./assets/yota-images/Terminals/hamburg-thumb.jpg"
+        },
+        {
+            name: "Dubai Terminal",
+            lat: 25.265,
+            lng: 55.285,
+            capacity: "3.5M TEU",
+            image: "./assets/yota-images/Terminals/dubai-thumb.jpg"
+        },
+        {
+            name: "Sydney Terminal",
+            lat: -33.845,
+            lng: 151.195,
+            capacity: "2.8M TEU",
+            image: "./assets/yota-images/Terminals/sydney-thumb.jpg"
+        }
+    ];
+    
+    // Create custom icon
+    const terminalIcon = L.divIcon({
+        className: 'terminal-marker',
+        html: '<div class="marker-pin"></div><i class="fas fa-anchor"></i>',
+        iconSize: [30, 42],
+        iconAnchor: [15, 42],
+        popupAnchor: [0, -36]
+    });
+    
+    // Add markers for each terminal
+    terminals.forEach(terminal => {
+        const marker = L.marker([terminal.lat, terminal.lng], { 
+            icon: terminalIcon 
+        }).addTo(map);
+        
+        // Custom popup content
+        const popupContent = `
+            <div class="map-popup">
+                <div class="popup-image" style="background-image: url('${terminal.image}')"></div>
+                <div class="popup-content">
+                    <h3>${terminal.name}</h3>
+                    <p><strong>Capacity:</strong> ${terminal.capacity}</p>
+                    <a href="#" class="popup-link">View Details <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        `;
+        
+        marker.bindPopup(popupContent, {
+            maxWidth: 300,
+            className: 'terminal-popup'
+        });
+    });
+}
+
+function animateStats() {
+    const statElements = document.querySelectorAll('.stat-number');
+    const speed = 200; // Lower is faster
+    
+    statElements.forEach(statElement => {
+        const target = parseInt(statElement.getAttribute('data-target'));
+        const increment = target / speed;
+        let current = 0;
+        
+        const updateStat = () => {
+            current += increment;
+            if (current < target) {
+                statElement.textContent = Math.floor(current).toLocaleString();
+                requestAnimationFrame(updateStat);
+            } else {
+                statElement.textContent = target.toLocaleString();
+            }
+        };
+        
+        // Start animation when element is in view
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    updateStat();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        observer.observe(statElement);
+    });
+}
+    </script>
+</body>
+</html>
