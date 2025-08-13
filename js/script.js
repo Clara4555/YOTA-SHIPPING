@@ -10,6 +10,9 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Add smooth scrolling for anchor links
     initSmoothScrolling();
+    
+    // Initialize responsive animations
+    initResponsiveAnimations();
 });
 
 // Loader with logo animation
@@ -122,7 +125,7 @@ function initTypewriter() {
     });
 }
 
-// Initialize AOS (Animate On Scroll)
+// Initialize AOS (Animate On Scroll) with responsive settings
 function initAOS() {
     AOS.init({
         duration: 800,
@@ -130,11 +133,62 @@ function initAOS() {
         once: true,
         offset: 100,
         disable: function() {
-            return window.innerWidth < 768;
+            const isMobile = window.innerWidth < 768;
+            if (isMobile) {
+                // Initialize fallback animations for mobile
+                initMobileAnimations();
+            }
+            return isMobile;
         }
     });
 }
 
+// Initialize animations for mobile devices
+function initMobileAnimations() {
+    const animatedElements = document.querySelectorAll('[data-aos]');
+    
+    animatedElements.forEach(element => {
+        // Remove AOS attributes to prevent conflicts
+        element.removeAttribute('data-aos');
+        element.removeAttribute('data-aos-delay');
+        element.removeAttribute('data-aos-duration');
+        
+        // Add mobile-specific animation class
+        element.classList.add('mobile-animate');
+    });
+    
+    // Initialize intersection observer for mobile animations
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    });
+    
+    document.querySelectorAll('.mobile-animate').forEach(element => {
+        observer.observe(element);
+    });
+}
+
+// Initialize responsive animations
+function initResponsiveAnimations() {
+    // Check if we're on mobile and AOS is disabled
+    if (window.innerWidth < 768) {
+        initMobileAnimations();
+    }
+    
+    // Reinitialize on window resize
+    window.addEventListener('resize', debounce(function() {
+        if (window.innerWidth < 768) {
+            initMobileAnimations();
+        }
+    }, 250));
+}
 
 // Initialize map markers animation
 function initMapMarkers() {
@@ -180,10 +234,14 @@ function initCustomAnimations() {
     const elementsToAnimate = document.querySelectorAll('[data-aos], .fade-in, .slide-up, .slide-left, .slide-right');
     
     elementsToAnimate.forEach(element => {
-        element.style.opacity = '0';
+    // Commented out opacity: 0 to keep all sections visible
+    // if (!element.classList.contains('always-visible')) {
+    //     element.style.opacity = '0';
+    // }
         observer.observe(element);
     });
 }
+
 // Counter Animation
 function initCounters() {
     const counters = document.querySelectorAll('.stat-number');
@@ -279,11 +337,15 @@ function initCardHoverEffects() {
     
     cards.forEach(card => {
         card.addEventListener('mouseenter', function() {
-            this.style.transform = 'translateY(-10px)';
+            if (window.innerWidth > 768) { // Only apply hover effects on desktop
+                this.style.transform = 'translateY(-10px)';
+            }
         });
         
         card.addEventListener('mouseleave', function() {
-            this.style.transform = 'translateY(0)';
+            if (window.innerWidth > 768) { // Only apply hover effects on desktop
+                this.style.transform = 'translateY(0)';
+            }
         });
     });
 }
@@ -326,39 +388,20 @@ style.textContent = `
         border-color: #ef4444 !important;
         box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1) !important;
     }
+    
+    /* Mobile animation styles */
+    .mobile-animate {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    
+    .mobile-animate.animate {
+        opacity: 1;
+        transform: translateY(0);
+    }
 `;
 document.head.appendChild(style);
-
-// Intersection Observer for animations
-function createObserver(callback, options = {}) {
-    const defaultOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px',
-        ...options
-    };
-    
-    return new IntersectionObserver(callback, defaultOptions);
-}
-
-// Add custom animations for specific elements
-function initCustomAnimations() {
-    // Animate elements on scroll
-    const animateOnScroll = (entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('animate');
-                observer.unobserve(entry.target);
-            }
-        });
-    };
-    
-    const observer = createObserver(animateOnScroll);
-    const elementsToAnimate = document.querySelectorAll('.fade-in, .slide-up, .slide-left, .slide-right');
-    
-    elementsToAnimate.forEach(element => {
-        observer.observe(element);
-    });
-}
 
 // Initialize page-specific functionality
 function initPageSpecific() {

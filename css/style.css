@@ -31,7 +31,17 @@ body {
     line-height: 1.8;
     color: var(--text-dark);
     overflow-x: hidden;
+    text-rendering: optimizeSpeed;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    width: 100%;
 }
+body, html{
+    overflow-x: hidden;
+}
+a {
+    text-decoration: none;
+  }
 
 .container {
     max-width: var(--max-width);

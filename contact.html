@@ -14,7 +14,6 @@
 </head>
 <body>
    
-
     <!-- Navigation -->
     <nav id="navbar" class="navbar">
         <div class="nav-container">
@@ -39,6 +38,7 @@
     </nav>
 
     <!-- Contact Hero Section -->
+       <!-- Contact Hero Section -->
    <!-- Contact Hero Section -->
 <section class="contact-hero">
     <div class="hero-container">
@@ -62,62 +62,52 @@
         </div>
     </div>
 </section>
+
     <!-- Contact Main Section -->
     <section class="contact-main section-padding">
         <div class="container">
-            <div class="contact-container">
+            <div class="contact-grid">
                 <!-- Contact Form -->
                 <div class="contact-form" data-aos="fade-right">
-                    <h2 class="section-title">SEND US A MESSAGE</h2>
-                    <p class="section-subtitle">Our team typically responds within 24 hours</p>
+                    <h2 class="section-title">Send Us a Message</h2>
+                    <p class="section-subtitle">We'll respond within 24 hours</p>
                     
                     <form id="contactForm" class="form">
                         <div class="form-group">
-                            <label for="name">Full Name*</label>
+                            <label for="name">Full Name</label>
                             <input type="text" id="name" name="name" required>
-                            <div class="input-icon">
-                                <i class="fas fa-user"></i>
-                            </div>
+                            <div class="underline-animation"></div>
                         </div>
                         
                         <div class="form-group">
-                            <label for="email">Email Address*</label>
+                            <label for="email">Email Address</label>
                             <input type="email" id="email" name="email" required>
-                            <div class="input-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
+                            <div class="underline-animation"></div>
                         </div>
                         
                         <div class="form-group">
                             <label for="phone">Phone Number</label>
                             <input type="tel" id="phone" name="phone">
-                            <div class="input-icon">
-                                <i class="fas fa-phone"></i>
-                            </div>
+                            <div class="underline-animation"></div>
                         </div>
                         
                         <div class="form-group">
-                            <label for="subject">Subject*</label>
+                            <label for="subject">Subject</label>
                             <select id="subject" name="subject" required>
-                                <option value="">Select a subject</option>
-                                <option value="General Inquiry">General Inquiry</option>
-                                <option value="Shipping Services">Shipping Services</option>
-                                <option value="Terminal Access">Terminal Access</option>
-                                <option value="Career Opportunities">Career Opportunities</option>
-                                <option value="Media Inquiry">Media Inquiry</option>
-                                <option value="Other">Other</option>
+                                <option value="" disabled selected>Select a subject</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="quote">Request a Quote</option>
+                                <option value="support">Customer Support</option>
+                                <option value="careers">Careers</option>
+                                <option value="other">Other</option>
                             </select>
-                            <div class="input-icon">
-                                <i class="fas fa-tag"></i>
-                            </div>
+                            <div class="underline-animation"></div>
                         </div>
                         
                         <div class="form-group">
-                            <label for="message">Your Message*</label>
-                            <textarea id="message" name="message" rows="6" required></textarea>
-                            <div class="input-icon">
-                                <i class="fas fa-comment"></i>
-                            </div>
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <div class="underline-animation"></div>
                         </div>
                         
                         <button type="submit" class="cta-button">
@@ -127,65 +117,62 @@
                 </div>
                 
                 <!-- Contact Info -->
-                <div class="contact-inf" data-aos="fade-left">
-                    <h2 class="section-title">CONTACT INFORMATION</h2>
-                    <p class="section-subtitle">Multiple ways to reach our global team</p>
-                    
-                    <div class="info-card">
-                        <div class="info-icon">
-                            <i class="fas fa-map-marker-alt"></i>
+                <div class="contact-info" data-aos="fade-left">
+                    <div class="info-card floating-animation">
+                        <div class="info-header">
+                            <h3>Contact Information</h3>
+                            <p>We're here to help with any questions about our services</p>
                         </div>
+                        
                         <div class="info-content">
-                            <h3>Headquarters</h3>
-                            <p>123 Harbor Blvd, New York, NY 10001, United States</p>
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="info-text">
+                                    <h4>Headquarters</h4>
+                                    <p>123 Harbor Blvd, New York, NY 10001</p>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="info-text">
+                                    <h4>Phone</h4>
+                                    <p>+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="info-text">
+                                    <h4>Email</h4>
+                                    <p>info@yotashipping.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="info-text">
+                                    <h4>Business Hours</h4>
+                                    <p>Monday - Friday: 8:00 AM - 6:00 PM</p>
+                                    <p>Saturday: 9:00 AM - 2:00 PM</p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                     
-                    <div class="info-card">
-                        <div class="info-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
-                        <div class="info-content">
-                            <h3>Phone Numbers</h3>
-                            <p>Main: +1 (555) 123-4567</p>
-                            <p>Emergency: +1 (555) 987-6543</p>
-                            <p>24/7 Support: +1 (555) 789-0123</p>
-                        </div>
-                    </div>
-                    
-                    <div class="info-card">
-                        <div class="info-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-                        <div class="info-content">
-                            <h3>Email Addresses</h3>
-                            <p>General: info@yotashipping.com</p>
-                            <p>Sales: sales@yotashipping.com</p>
-                            <p>Support: support@yotashipping.com</p>
-                        </div>
-                    </div>
-                    
-                    <div class="info-card">
-                        <div class="info-icon">
-                            <i class="fas fa-clock"></i>
-                        </div>
-                        <div class="info-content">
-                            <h3>Office Hours</h3>
-                            <p>Monday - Friday: 8:00 AM - 6:00 PM (EST)</p>
-                            <p>Saturday: 9:00 AM - 2:00 PM (EST)</p>
-                            <p>Sunday: Closed</p>
-                        </div>
-                    </div>
-                    
-                    <div class="social-links">
-                        <h3>Connect With Us</h3>
-                        <div class="social-icons">
-                            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-                            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
-                            <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
-                            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
-                            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
-                        </div>
+                    <div class="map-container">
+                        <div class="map-overlay" onclick="style.pointerEvents='none'"></div>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.215256018658!2d-73.98784492423942!3d40.74844097138951!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1689876543210!5m2!1sen!2sus" 
+                                width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
                 </div>
             </div>
@@ -193,79 +180,78 @@
     </section>
 
     <!-- Global Offices Section -->
-    <section class="offices-section section-padding bg-light">
+    <section class="global-offices section-padding bg-light">
         <div class="container">
             <div class="section-header" data-aos="fade-up">
-                <h2 class="section-title">OUR GLOBAL OFFICES</h2>
-                <p class="section-subtitle">Find a YOTA office near you</p>
+                <h2 class="section-title">Our Global Offices</h2>
+                <p class="section-subtitle">Connect with our team around the world</p>
             </div>
             
             <div class="offices-grid">
                 <div class="office-card" data-aos="fade-up" data-aos-delay="100">
                     <div class="office-image">
-                        <img src="./assets/yota-images/img0016.jpg" alt="Rotterdam Office">
+                        <img src="./assets/yota-images/Home/IMG21.jpg" alt="New York Office">
                     </div>
                     <div class="office-content">
-                        <h3>Rotterdam, Netherlands</h3>
-                        <div class="office-info">
-                            <p><i class="fas fa-map-marker-alt"></i> Port of Rotterdam, 3000 AN</p>
-                            <p><i class="fas fa-phone"></i> +31 10 123 4567</p>
-                            <p><i class="fas fa-envelope"></i> rotterdam@yotashipping.com</p>
+                        <h3>New York</h3>
+                        <p>123 Harbor Blvd, New York, NY 10001</p>
+                        <div class="office-contact">
+                            <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                            <p><i class="fas fa-envelope"></i> ny@yotashipping.com</p>
                         </div>
-                        <a href="#" class="read-more">Get Directions <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
                 
                 <div class="office-card" data-aos="fade-up" data-aos-delay="200">
                     <div class="office-image">
-                        <img src="./assets/yota-images/img0013.jpg" alt="Singapore Office">
+                        <img src="./assets/yota-images/Home/yota-img1.jpg" alt="Rotterdam Office">
                     </div>
                     <div class="office-content">
-                        <h3>Singapore</h3>
-                        <div class="office-info">
-                            <p><i class="fas fa-map-marker-alt"></i> 1 Maritime Square, Singapore 099253</p>
-                            <p><i class="fas fa-phone"></i> +65 6123 4567</p>
-                            <p><i class="fas fa-envelope"></i> singapore@yotashipping.com</p>
+                        <h3>Rotterdam</h3>
+                        <p>456 Maritime Ave, Rotterdam, Netherlands</p>
+                        <div class="office-contact">
+                            <p><i class="fas fa-phone"></i> +31 10 123 4567</p>
+                            <p><i class="fas fa-envelope"></i> rotterdam@yotashipping.com</p>
                         </div>
-                        <a href="#" class="read-more">Get Directions <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
                 
                 <div class="office-card" data-aos="fade-up" data-aos-delay="300">
                     <div class="office-image">
-                        <img src="./assets/yota-images/img0011.jpg" alt="Hong Kong Office">
+                        <img src="./assets/yota-images/Home/yota-img2.jpg" alt="Singapore Office">
                     </div>
                     <div class="office-content">
-                        <h3>Hong Kong</h3>
-                        <div class="office-info">
-                            <p><i class="fas fa-map-marker-alt"></i> Harbour City, Tsim Sha Tsui, Hong Kong</p>
-                            <p><i class="fas fa-phone"></i> +852 2123 4567</p>
-                            <p><i class="fas fa-envelope"></i> hongkong@yotashipping.com</p>
+                        <h3>Singapore</h3>
+                        <p>789 Portside Rd, Singapore 098765</p>
+                        <div class="office-contact">
+                            <p><i class="fas fa-phone"></i> +65 6123 4567</p>
+                            <p><i class="fas fa-envelope"></i> singapore@yotashipping.com</p>
                         </div>
-                        <a href="#" class="read-more">Get Directions <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact CTA Section -->
+    <!-- CTA Section -->
     <section class="contact-cta">
         <div class="container" data-aos="fade-up">
-            <h2>NEED IMMEDIATE ASSISTANCE?</h2>
-            <p>Our customer support team is available 24/7 to help with urgent shipping inquiries and emergencies.</p>
-            <div class="cta-buttons">
-                <a href="contact.html" class="cta-button">
-                    <i class="fas fa-phone"></i> Call Now
-                </a>
-                <a href="contact.html" class="cta-button secondary">
-                    <i class="fas fa-comments"></i> Live Chat
-                </a>
+            <div class="cta-content">
+                <h2>Need Immediate Assistance?</h2>
+                <p>Our customer support team is available 24/7 to help with urgent shipping inquiries.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="cta-button">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                    <a href="" class="cta-button secondary">
+                        <i class="fas fa-envelope"></i> Email Support
+                    </a>
+                </div>
             </div>
         </div>
     </section>
 
-     <!-- Footer -->
+    <!-- Footer -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -337,7 +323,6 @@
         </div>
     </footer>
 
-
     <!-- Back to Top Button -->
     <button id="back-to-top" class="back-to-top">
         <i class="fas fa-chevron-up"></i>
@@ -348,50 +333,67 @@
     <script src="js/script.js"></script>
     <script src="js/contact.js"></script>
     <script>
+        // Initialize AOS with responsive settings
         AOS.init({
-            duration: 1000,
+            duration: 800,
             easing: 'ease-in-out',
-            once: true
+            once: true,
+            disable: function() {
+                return window.innerWidth < 768;
+            }
         });
+
         // Contact Page JavaScript
-document.addEventListener('DOMContentLoaded', function() {
-    // Form validation
-    const contactForm = document.getElementById('contactForm');
-    
-    if (contactForm) {
-        contactForm.addEventListener('submit', function(e) {
-            e.preventDefault();
+        document.addEventListener('DOMContentLoaded', function() {
+            // Form validation
+            const contactForm = document.getElementById('contactForm');
             
-            // Simple validation
-            const name = document.getElementById('name').value.trim();
-            const email = document.getElementById('email').value.trim();
-            const subject = document.getElementById('subject').value;
-            const message = document.getElementById('message').value.trim();
-            
-            if (!name || !email || !subject || !message) {
-                alert('Please fill in all required fields');
-                return;
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Simple validation
+                    const name = document.getElementById('name').value.trim();
+                    const email = document.getElementById('email').value.trim();
+                    const subject = document.getElementById('subject').value;
+                    const message = document.getElementById('message').value.trim();
+                    
+                    if (!name || !email || !subject || !message) {
+                        alert('Please fill in all required fields');
+                        return;
+                    }
+                    
+                    if (!validateEmail(email)) {
+                        alert('Please enter a valid email address');
+                        return;
+                    }
+                    
+                    // Form submission would go here
+                    alert('Thank you for your message! We will get back to you soon.');
+                    contactForm.reset();
+                });
             }
             
-            if (!validateEmail(email)) {
-                alert('Please enter a valid email address');
-                return;
+            // Email validation helper
+            function validateEmail(email) {
+                const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                return re.test(email);
             }
             
-            // Form submission would go here
-            alert('Thank you for your message! We will get back to you soon.');
-            contactForm.reset();
+            // Add animation to form inputs on focus
+            const inputs = document.querySelectorAll('.form-group input, .form-group textarea, .form-group select');
+            inputs.forEach(input => {
+                input.addEventListener('focus', function() {
+                    this.parentElement.querySelector('.underline-animation').classList.add('active');
+                });
+                
+                input.addEventListener('blur', function() {
+                    if (!this.value) {
+                        this.parentElement.querySelector('.underline-animation').classList.remove('active');
+                    }
+                });
+            });
         });
-    }
-    
-    // Email validation helper
-    function validateEmail(email) {
-        const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        return re.test(email);
-    }
-    
-   
-});
     </script>
 </body>
 </html>
